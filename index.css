@@ -1,0 +1,85 @@
+*{
+  background-color: rgb(255, 240, 217);
+}
+
+.Name{
+
+  font-style: italic;
+  text-decoration: underline;
+  color: #3c0e0e;
+  text-align: center;
+}
+
+ /* .contact{
+margin-right: 10;
+color: #3c0e0e;
+background-color: rgb(255, 255, 255);
+padding-left: 300px;
+padding-right: 30px;
+}
+
+
+
+.about{
+  margin-right: 10;
+color: #3c0e0e;
+background-color: rgb(255, 255, 255);
+padding-left: 550px;
+padding-right: 30px;
+
+}  */ 
+ a:link{
+  text-decoration: none;
+  color: #ecb1b1;
+  border: 3px solid rgb(235, 121, 121);
+  border-radius: 4px;
+}
+
+
+
+
+
+.sections {
+  display: flex;
+  justify-content: center;
+   align-items: flex-start;
+  gap: 40px;                  
+   margin-top: 30px;
+}
+
+.contact, .about, .education, .exp{
+  flex: 0 0 40%;             
+ color: #3c0e0e;
+  background-color: beige;
+  padding-top: 10px;
+  padding-bottom:50px ;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+  margin-top: 60px;
+  padding-left: 30px;
+  padding-right: 30px;
+}
+
+
+.sections1 {
+  display: flex;
+  justify-content: center;
+   align-items: flex-start;
+  gap: 40px;                  
+   margin-top: 30x;
+}
+
+.uni{
+  border: 3px solid   #e08585;
+  background-color: #ecb1b1;
+}
+
+h2{
+  border: 3px solid brown;
+  background-color: #e08585;
+}
+
+
+.education, .exp{
+  margin-right: 600px;
+}
